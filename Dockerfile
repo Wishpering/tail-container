@@ -44,6 +44,7 @@ FROM scratch AS runtime
 ARG BUILD_DIR
 ARG BUILD_USER
 
+COPY --from=builder /etc/group /etc/group
 COPY --from=build /etc/passwd /etc/passwd
 COPY --from=build /usr/share/zoneinfo/UTC /etc/timezone
 COPY --from=build "${BUILD_DIR}/coreutils/src/tail" /bin/tail
