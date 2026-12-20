@@ -1,1 +1,1 @@
-Just container with staticly build tail utility
+Minimal scratch-based container image with a statically linked GNU tail
